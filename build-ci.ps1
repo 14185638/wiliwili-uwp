@@ -6,7 +6,7 @@ $borealisRef = "winrt-dev"
 $borealisCommit = "b35041cb0c8589e41a4a1510745a195831a06e68"
 $wiliwiliRepo = "https://github.com/14185638/wiliwili.git"
 $wiliwiliRef = "winrt-dev"
-$wiliwiliCommit = "c99f0e6df7d0ba7ce79c5e4c33e52d50e46b850d"
+$wiliwiliCommit = "5a4f1296dfbbf260741ea273f9ccc51e7a91bedd"
 
 function Ensure-GitCheckout {
     param(
