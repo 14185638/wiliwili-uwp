@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <!--
+    VS2026 的 AppxPackage 目标 _GeneratePrisForPortableLibraries 会把原生 DLL
+    （libs/mpv/bin/*.dll）交给 GenerateResource 抽取 .resw，并误报 MSB3821，
+    导致编译成功后打包失败。该目标只处理便携类库的资源索引，关闭后
+    resources.pri 仍会由 Appx 目标正常生成（已验证产物包含 resources.pri）。
+  -->
+  <PropertyGroup>
+    <AppxGeneratePrisForPortableLibrariesEnabled>false</AppxGeneratePrisForPortableLibrariesEnabled>
+  </PropertyGroup>
+</Project>
